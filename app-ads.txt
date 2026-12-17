@@ -1,4 +1,4 @@
-OWNERDOMAIN=huseyinacikbas19.github.io
+OWNERDOMAIN=hastudiosgames.com
 
 # Google AdMob
 google.com, pub-3924161866592184, DIRECT, f08c47fec0942fa0
