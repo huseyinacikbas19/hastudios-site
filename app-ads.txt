@@ -1,7 +1,7 @@
 OWNERDOMAIN=hastudiosgames.com
 
 # Google AdMob
-google.com, pub-3924161866592184, DIRECT, f08c47fec0942fa0
+google.com, pub-1598241156220180, DIRECT, f08c47fec0942fa0
 
 # Liftoff (Vungle)
 vungle.com, 6b2059e8534cefa69b8ecc20, DIRECT, c107d686becd2d77
